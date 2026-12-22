@@ -1,5 +1,2 @@
-# htmlproject_1
+Cafe Lindenblatt eine Test HTML Seite 
 
-Wir erstellen hier ein HTML Testprojekt.
-
-Dieses Projekt wird auf github gehostet und steht dort auf privat. 
